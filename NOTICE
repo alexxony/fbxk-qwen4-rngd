@@ -1,0 +1,15 @@
+fbxk: Qwen/Qwen4-35B-A3B-FP8 served on 2 FuriosaAI RNGD chips. Source of the experimental package dyn-b4-exp-0.2.
+
+Copyright 2026 Kim Sanghyun
+Contributors: Im kyungbin, Lee dong Uk, Lee MinSoo, Song HaGyoung, Cho ChunSan, Oh SangMin
+The fbxk server code (fbxk/) and the engine code (engine/) are licensed under the Apache License, Version 2.0 (LICENSE).
+
+Model: the code serves Qwen/Qwen4-35B-A3B-FP8 (Apache-2.0), revision 4d35041fcd017a5608bd83bb65388757919d029c, https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8. No model weights are included in this repository. engine/layout/convert_sdk_layout.py re-lays out the checkpoint tensors for the two-chip RNGD kernels.
+
+FuriosaAI SDK: the code runs on the FuriosaAI SDK (furiosa-torch, furiosa-kernels, furiosa-tcl 2026.6.0b0). The SDK is under a proprietary (non open source) FuriosaAI license; it is not included and is not covered by the Apache License of this repository. No compiled programs are included.
+
+SDK-derived kernels: four files in the package — engine/kernels/bf16_variants.py, engine/kernels/attention.py, engine/kernels/sdk_units.py, engine/kernels/hc.py — are original or derivative code of the FuriosaAI SDK and are NOT distributed in this repository. Do not assume the Apache License of this repository covers them.
+
+Package format: FXB_EX schema 1 as defined by fxbX (https://github.com/smallstep-zzz/fxbX, Apache-2.0, commit 5fd88706b5c4522b8664729548c52e94f1ddf80c). fbxk/package.py re-implements its archive rules (fxbex/package.py, bundled.py, optimization.py); no fxbX code is included.
+
+EXPERIMENTAL, UNCERTIFIED: release dyn-b4-exp-0.2 carries no certification.

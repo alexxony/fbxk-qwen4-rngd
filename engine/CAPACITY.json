@@ -1,0 +1,175 @@
+{
+ "format": "t114_capacity_v1",
+ "utc": "2026-12-12T06:07:49Z",
+ "argv": [
+  "make_code_c.py",
+  "--src",
+  "/root/ksh/handoff/serving/task109/code_t109",
+  "--dst",
+  "/root/ksh/handoff/serving/task114/code_c98w5",
+  "--ctx",
+  "98304",
+  "--wide-src",
+  "/root/ksh/handoff/serving/task114/src/indexer_wide.py",
+  "--sealed-root",
+  "/root/ksh/handoff/serving/task106/code_v5"
+ ],
+ "ctx": 98304,
+ "rules": {
+  "NB": "C + 1",
+  "RE": "C + 1",
+  "GCAP": "C / 4"
+ },
+ "values": {
+  "NB": 98305,
+  "RE": 98305,
+  "GCAP": 24576
+ },
+ "src": "/root/ksh/handoff/serving/task109/code_t109",
+ "src_sealed_check": {
+  "sealed_root": "/root/ksh/handoff/serving/task106/code_v5",
+  "py_files": 33,
+  "mismatch": []
+ },
+ "substitutions": [
+  {
+   "file": "engine/state.py",
+   "line": 24,
+   "old": "NB = 32769  # KV slots, slot 0 reserved (DUMMY), slot of position p is p + 1",
+   "new": "NB = 98305  # KV slots, slot 0 reserved (DUMMY), slot of position p is p + 1"
+  },
+  {
+   "file": "engine/state.py",
+   "line": 25,
+   "old": "RE = 32769  # RoPE table rows (C + 1)",
+   "new": "RE = 98305  # RoPE table rows (C + 1)"
+  },
+  {
+   "file": "engine/state.py",
+   "line": 26,
+   "old": "GCAP = 8192  # compressed key rows of the indexer (design 4 fixed axes)",
+   "new": "GCAP = 24576  # compressed key rows of the indexer (design 4 fixed axes)"
+  },
+  {
+   "file": "kernels/attention.py",
+   "line": 46,
+   "old": "NB = 32769",
+   "new": "NB = 98305"
+  },
+  {
+   "file": "kernels/bf16_variants.py",
+   "line": 133,
+   "old": "NB_DEFAULT = RE_DEFAULT = 32769  # design 4 fixed axes Nb = Re = C + 1",
+   "new": "NB_DEFAULT = RE_DEFAULT = 98305  # design 4 fixed axes Nb = Re = C + 1"
+  },
+  {
+   "file": "kernels/indexer.py",
+   "line": 58,
+   "old": "BUDGET, KGROUPS, A_PAD, GCAP, DUMMY = 2048, 512, 2056, 8192, 0",
+   "new": "BUDGET, KGROUPS, A_PAD, GCAP, DUMMY = 2048, 512, 2056, 24576, 0"
+  },
+  {
+   "file": "kernels/sdk_units.py",
+   "line": 102,
+   "old": "GCAP = 8192  # design 4 fixed axis Gcap",
+   "new": "GCAP = 24576  # design 4 fixed axis Gcap"
+  }
+ ],
+ "files": {
+  "engine/state.py": {
+   "sha256_before": "3b34e5d1fecd655420c3b93cd1db1659e8b637700c40708069ad29fcd3b1495e",
+   "sha256_after": "f82b12dada654d55f21804a2f0f6d1d4adbeae161d3ccd5892ba887ca3be3a71"
+  },
+  "kernels/attention.py": {
+   "sha256_before": "bf577142fb71ae795bacc61924c92efab06956a8728a541b24d43fda97837e48",
+   "sha256_after": "dac7f6007b157ffc1f068cd0e7f16b904d4ecf4b8e511ac8017540672d03bdeb"
+  },
+  "kernels/bf16_variants.py": {
+   "sha256_before": "1b25184bc6c0f0beb11f0ecab821066d4285fbc02a69bd430127faa12585428c",
+   "sha256_after": "d230022fdf728bf621b1b2ad651f70d3cb83902e5f1f1705248822772bd139cc"
+  },
+  "kernels/indexer.py": {
+   "sha256_before": "af2d8b431735edabc352b4ffaad014d5a429a7196466013fdddadf0098e8d5bf",
+   "sha256_after": "c17ed7e1ab80c3cb9cd02931f2570069b15995e981773056827d3422e26f8ab1"
+  },
+  "kernels/sdk_units.py": {
+   "sha256_before": "88fb12dcd6d685a17d359066215b29f9ae8d24560cedfd0582612c256769c96b",
+   "sha256_after": "33c19f1944b96dbfb9ef281d1388c24d297d9e958741bac794d70a089124fba0"
+  },
+  "engine/engine.py": {
+   "sha256_before": "a01e4c8d8831ea15aece5a27993c6aad51f75851579edc1ccebaa1b8a90cb6bb",
+   "sha256_after": "9204863050354057388cfb4fcc68a76e627a3477bb2b0a9d95223bd208e70033"
+  },
+  "bench/serve_bench.py": {
+   "sha256_before": "cf1ec8a7cc059ad1c132c2e7fbe606d5084c0b5b156c275628bbc3e82aa0aa46",
+   "sha256_after": "ff903546584988a0fe15d19e7103dbbdd2ade54b050b9e555827b310943c32f0"
+  }
+ },
+ "u10_module": "indexer_wide",
+ "u10_switch": {
+  "module": "indexer_wide",
+  "substitutions": [
+   {
+    "file": "engine/engine.py",
+    "line": 122,
+    "old": "\"U10\": \"indexer\",",
+    "new": "\"U10\": \"indexer_wide\","
+   },
+   {
+    "file": "engine/engine.py",
+    "line": 208,
+    "old": "for n in (\"hc\", \"bf16_variants\", \"indexer\", \"ple\", \"attention\", \"sdk_units\", \"relayout\")",
+    "new": "for n in (\"hc\", \"bf16_variants\", \"indexer\", \"indexer_wide\", \"ple\", \"attention\", \"sdk_units\", \"relayout\")"
+   },
+   {
+    "file": "engine/engine.py",
+    "line": 1341,
+    "old": "                sel = K(\"U10\", sh)(fit(qi, (T, 4, 128)), self.st[\"ck\"][l].t, H(\"U10\", sh, 2, lambda: hi(\"complete\")), H(\"U10\", sh, 3, lambda: hi(\"complete4\")),\n                                   H(\"U10\", sh, 4, lambda: hi(\"query_counts\")))\n                if cap is not None:\n                    cap[\"indexer_groups\"] = fit(rt.to_host(sel[2]), (T, -1)).clone()\n                idx_h = fit(rt.to_host(sel[0]), (T, A))\n                valid_h = fit(rt.to_host(sel[1]), (T, A)) > 0\n",
+    "new": "                if T <= 1024:  # TASK-114: indexer_wide U10 lowers at Gcap 24,576 only for T <= 1,024 (t114_u10wide3)\n                    sels = [(T, K(\"U10\", sh)(fit(qi, (T, 4, 128)), self.st[\"ck\"][l].t, H(\"U10\", sh, 2, lambda: hi(\"complete\")), H(\"U10\", sh, 3, lambda: hi(\"complete4\")),\n                                             H(\"U10\", sh, 4, lambda: hi(\"query_counts\"))))]\n                else:  # TASK-114 U10 row split into P1024 calls (make_code_c.py WIDE_SUBS)\n                    qi_h = fit(rt.to_host(qi), (T, 4, 128))\n                    sels = [(1024, K(\"U10\", \"P1024\")(qi_h[r0:r0 + 1024].contiguous(), self.st[\"ck\"][l].t,\n                                                     *(hi(k)[r0:r0 + 1024].contiguous() for k in (\"complete\", \"complete4\", \"query_counts\"))))\n                            for r0 in range(0, T, 1024)]\n                if cap is not None:\n                    cap[\"indexer_groups\"] = torch.cat([fit(rt.to_host(s[2]), (n, -1)) for n, s in sels]).clone()\n                idx_h = torch.cat([fit(rt.to_host(s[0]), (n, A)) for n, s in sels])\n                valid_h = torch.cat([fit(rt.to_host(s[1]), (n, A)) for n, s in sels]) > 0\n"
+   },
+   {
+    "file": "engine/engine.py",
+    "line": 949,
+    "old": "                    out.add((\"U10\", sh))\n",
+    "new": "                    out.add((\"U10\", sh) if int(sh[1:]) <= 1024 else (\"U10\", \"P1024\"))  # TASK-114 U10 row split\n"
+   }
+  ],
+  "added_files": {
+   "kernels/indexer_wide.py": {
+    "source": "/root/ksh/handoff/serving/task114/src/indexer_wide.py",
+    "sha256": "24b8292343b7619a7ae1e952bf45f4acad00f83715995636311d32e6017d64a3"
+   }
+  }
+ },
+ "long_smoke": {
+  "flag": "--long-smoke-uncertified",
+  "limit": 98304,
+  "certification": null,
+  "semantics": "without the flag: unchanged (rows <= 4,608 by check_limit; above only with --long-cert-verdict 16K+32K PASS, <= 32,768); with the flag: rows <= C without certification, header long_cert.uncertified_smoke = true, excludes --long-cert-verdict, state.NB - 1 == C, accuracy-set names (index 0 / 1) refused; NON-reference smoke only, no accuracy claim",
+  "substitutions": [
+   {
+    "file": "bench/serve_bench.py",
+    "line": 145,
+    "old": "    ap.add_argument(\"--long-cert-verdict\", default=None, help=\"judge_long verdict JSON (DEC-091): with 16K and 32K PASS, inputs above the sealed 4,608 limit up to the KV capacity are allowed\")\n",
+    "new": "    ap.add_argument(\"--long-cert-verdict\", default=None, help=\"judge_long verdict JSON (DEC-091): with 16K and 32K PASS, inputs above the sealed 4,608 limit up to the KV capacity are allowed\")\n    ap.add_argument(\"--long-smoke-uncertified\", action=\"store_true\", help=\"TASK-114 capacity 98304 code root only: NON-reference smoke, rows up to 98304 without a certification (header long_cert.uncertified_smoke, no accuracy claim); excludes --long-cert-verdict, refuses index 0 / 1 inputs\")\n"
+   },
+   {
+    "file": "bench/serve_bench.py",
+    "line": 331,
+    "old": "        idx = int(nm[1:]) if nm[1:].isdigit() else -1\n",
+    "new": "        idx = int(nm[1:]) if nm[1:].isdigit() else -1\n        if (LONG_CERT[\"verdict\"] or {}).get(\"uncertified_smoke\") and idx in (0, 1):  # TASK-114 smoke: accuracy-set names stay out\n            raise SetupError(f\"{nm}: accuracy-set input (index 0 / 1) refused under --long-smoke-uncertified\")\n"
+   },
+   {
+    "file": "bench/serve_bench.py",
+    "line": 1518,
+    "old": "    if a.long_cert_verdict:\n        load_long_cert(a.long_cert_verdict)\n",
+    "new": "    if a.long_cert_verdict:\n        load_long_cert(a.long_cert_verdict)\n    if a.long_smoke_uncertified:  # TASK-114 make_code_c.py SMOKE_SUBS: smoke only, no certification claim\n        if a.long_cert_verdict:\n            raise SetupError(\"--long-smoke-uncertified excludes --long-cert-verdict\")\n        if rm.S.NB - 1 != 98304:\n            raise SetupError(f\"--long-smoke-uncertified: engine state NB - 1 = {rm.S.NB - 1} != code root capacity 98304\")\n        LONG_CERT.update(limit=98304, verdict={\"uncertified_smoke\": True, \"limit\": 98304, \"classes\": None, \"tol\": None,\n                                              \"note\": \"TASK-114 NON-reference long-prompt smoke: rows up to the KV capacity without a certification; no accuracy claim\"})\n"
+   }
+  ]
+ },
+ "generator": {
+  "file": "/root/ksh/handoff/serving/task114/make_code_c.py",
+  "sha256": "ebc645b102340b63425d7913977b5e5a10072089f9f705b43484fab398bd0e18"
+ },
+ "unchanged_by_design": "batch-only constants (indexer_batch CTX, batch_units CTX/RE, migrate_batch NS/GC, batch_groups GCAP, MAX_POS of batch_engine_a / s2_scheduler / warmup_a), serve_bench LONG_CERT certified limit (32,768 with --long-cert-verdict), state.CERTIFIED_MAX_TOKENS: CAPACITY_MAP.md section 3"
+}
