@@ -1,0 +1,946 @@
+{
+ "format": "t172_s2_model_verdict_v1",
+ "gate": "s2_shadow",
+ "task": "TASK-172",
+ "mode": "shadow",
+ "tag": "main",
+ "dry_cpu": false,
+ "status": "PASS",
+ "complete": true,
+ "utc": "2026-12-23T17:10:36Z",
+ "run_dir": "/root/ksh/handoff/serving/task172/out/s2_model_runs/shadow_main",
+ "reason": null,
+ "numbers": {
+  "cold.rss_hwm_gib": 2.326,
+  "cold.seconds": 176.4,
+  "hot.rss_hwm_gib": 2.326,
+  "hot.seconds": 137.81,
+  "cache": {
+   "files_start": 800,
+   "after_cold": 820,
+   "after_hot": 820,
+   "seeded": 800
+  },
+  "cold.forced": {
+   "rows": 3378,
+   "accepted": 2800,
+   "pooled_rate": 0.8288928359976317,
+   "cpu_pooled_rate": 0.8285968028419183,
+   "draft_vs_cpu_mtp_rate": 0.9384251036116045,
+   "a0_vs_cpu_main_rate": 0.9431616341030196,
+   "mismatch_rows_median_margin": 0.25,
+   "mismatch_rows": 208,
+   "per_sequence": [
+    {
+     "name": "en_explain_tcp_off",
+     "rows": 256,
+     "npu_rate": 0.81640625,
+     "cpu_rate_same_rows": 0.8125,
+     "cpu_rate_file": 0.8125,
+     "abs_diff_vs_cpu_file": 0.00390625,
+     "draft_vs_cpu_mtp": 0.93359375,
+     "a0_vs_cpu_main": 0.9453125,
+     "g0_npu_equals_stored": true
+    },
+    {
+     "name": "en_explain_vaccine_off",
+     "rows": 256,
+     "npu_rate": 0.7578125,
+     "cpu_rate_same_rows": 0.7421875,
+     "cpu_rate_file": 0.7421875,
+     "abs_diff_vs_cpu_file": 0.015625,
+     "draft_vs_cpu_mtp": 0.94140625,
+     "a0_vs_cpu_main": 0.92578125,
+     "g0_npu_equals_stored": true
+    },
+    {
+     "name": "en_howto_git_high",
+     "rows": 256,
+     "npu_rate": 0.8984375,
+     "cpu_rate_same_rows": 0.90625,
+     "cpu_rate_file": 0.90625,
+     "abs_diff_vs_cpu_file": 0.0078125,
+     "draft_vs_cpu_mtp": 0.94921875,
+     "a0_vs_cpu_main": 0.9609375,
+     "g0_npu_equals_stored": true
+    },
+    {
+     "name": "en_howto_sourdough_off",
+     "rows": 256,
+     "npu_rate": 0.83984375,
+     "cpu_rate_same_rows": 0.83984375,
+     "cpu_rate_file": 0.83984375,
+     "abs_diff_vs_cpu_file": 0.0,
+     "draft_vs_cpu_mtp": 0.93359375,
+     "a0_vs_cpu_main": 0.9609375,
+     "g0_npu_equals_stored": true
+    },
+    {
+     "name": "ko_question_budget_off",
+     "rows": 256,
+     "npu_rate": 0.7421875,
+     "cpu_rate_same_rows": 0.7578125,
+     "cpu_rate_file": 0.7578125,
+     "abs_diff_vs_cpu_file": 0.015625,
+     "draft_vs_cpu_mtp": 0.921875,
+     "a0_vs_cpu_main": 0.9375,
+     "g0_npu_equals_stored": true
+    },
+    {
+     "name": "ko_question_season_off",
+     "rows": 256,
+     "npu_rate": 0.765625,
+     "cpu_rate_same_rows": 0.77734375,
+     "cpu_rate_file": 0.77734375,
+     "abs_diff_vs_cpu_file": 0.01171875,
+     "draft_vs_cpu_mtp": 0.9140625,
+     "a0_vs_cpu_main": 0.90625,
+     "g0_npu_equals_stored": true
+    },
+    {
+     "name": "math_discount_high",
+     "rows": 256,
+     "npu_rate": 0.95703125,
+     "cpu_rate_same_rows": 0.95703125,
+     "cpu_rate_file": 0.95703125,
+     "abs_diff_vs_cpu_file": 0.0,
+     "draft_vs_cpu_mtp": 0.96875,
+     "a0_vs_cpu_main": 0.98046875,
+     "g0_npu_equals_stored": true
+    },
+    {
+     "name": "math_trains_off",
+     "rows": 256,
+     "npu_rate": 0.94140625,
+     "cpu_rate_same_rows": 0.9375,
+     "cpu_rate_file": 0.9375,
+     "abs_diff_vs_cpu_file": 0.00390625,
+     "draft_vs_cpu_mtp": 0.984375,
+     "a0_vs_cpu_main": 0.9921875,
+     "g0_npu_equals_stored": true
+    },
+    {
+     "name": "py_code_dedupe_off",
+     "rows": 256,
+     "npu_rate": 0.96484375,
+     "cpu_rate_same_rows": 0.9609375,
+     "cpu_rate_file": 0.9609375,
+     "abs_diff_vs_cpu_file": 0.00390625,
+     "draft_vs_cpu_mtp": 0.98828125,
+     "a0_vs_cpu_main": 0.99609375,
+     "g0_npu_equals_stored": true
+    },
+    {
+     "name": "py_code_wordfreq_high",
+     "rows": 256,
+     "npu_rate": 0.8515625,
+     "cpu_rate_same_rows": 0.85546875,
+     "cpu_rate_file": 0.85546875,
+     "abs_diff_vs_cpu_file": 0.00390625,
+     "draft_vs_cpu_mtp": 0.94140625,
+     "a0_vs_cpu_main": 0.94921875,
+     "g0_npu_equals_stored": true
+    },
+    {
+     "name": "rewrite_email_off",
+     "rows": 256,
+     "npu_rate": 0.83203125,
+     "cpu_rate_same_rows": 0.82421875,
+     "cpu_rate_file": 0.82421875,
+     "abs_diff_vs_cpu_file": 0.0078125,
+     "draft_vs_cpu_mtp": 0.953125,
+     "a0_vs_cpu_main": 0.9375,
+     "g0_npu_equals_stored": true
+    },
+    {
+     "name": "sum_paragraph_off",
+     "rows": 81,
+     "npu_rate": 0.8765432098765432,
+     "cpu_rate_same_rows": 0.8765432098765432,
+     "cpu_rate_file": 0.8765432098765432,
+     "abs_diff_vs_cpu_file": 0.0,
+     "draft_vs_cpu_mtp": 0.9629629629629629,
+     "a0_vs_cpu_main": 0.9876543209876543,
+     "g0_npu_equals_stored": true
+    },
+    {
+     "name": "write_poem_rain_high",
+     "rows": 256,
+     "npu_rate": 0.73046875,
+     "cpu_rate_same_rows": 0.73828125,
+     "cpu_rate_file": 0.73828125,
+     "abs_diff_vs_cpu_file": 0.0078125,
+     "draft_vs_cpu_mtp": 0.91015625,
+     "a0_vs_cpu_main": 0.90234375,
+     "g0_npu_equals_stored": true
+    },
+    {
+     "name": "write_story_lighthouse_off",
+     "rows": 225,
+     "npu_rate": 0.64,
+     "cpu_rate_same_rows": 0.6222222222222222,
+     "cpu_rate_file": 0.6222222222222222,
+     "abs_diff_vs_cpu_file": 0.01777777777777778,
+     "draft_vs_cpu_mtp": 0.84,
+     "a0_vs_cpu_main": 0.84,
+     "g0_npu_equals_stored": true
+    }
+   ],
+   "max_abs_diff_vs_cpu": 0.01777777777777778,
+   "noise_per_input_abs_diff_max_tolm": 0.031496062992125984,
+   "note": "per-sequence values are record-only (R5 judges the pooled value)"
+  },
+  "cold.free": {
+   "per_sequence": [
+    {
+     "name": "L0s",
+     "rounds": 128,
+     "rate": 0.7734375
+    },
+    {
+     "name": "S0d",
+     "rounds": 128,
+     "rate": 0.78125
+    },
+    {
+     "name": "en_explain_tcp_off",
+     "rounds": 256,
+     "rate": 0.828125
+    },
+    {
+     "name": "en_explain_vaccine_off",
+     "rounds": 256,
+     "rate": 0.765625
+    },
+    {
+     "name": "en_howto_git_high",
+     "rounds": 256,
+     "rate": 0.828125
+    },
+    {
+     "name": "en_howto_sourdough_off",
+     "rounds": 256,
+     "rate": 0.79296875
+    },
+    {
+     "name": "ko_question_budget_off",
+     "rounds": 256,
+     "rate": 0.70703125
+    },
+    {
+     "name": "ko_question_season_off",
+     "rounds": 256,
+     "rate": 0.7265625
+    },
+    {
+     "name": "math_discount_high",
+     "rounds": 256,
+     "rate": 0.953125
+    },
+    {
+     "name": "math_trains_off",
+     "rounds": 256,
+     "rate": 0.93359375
+    },
+    {
+     "name": "py_code_dedupe_off",
+     "rounds": 256,
+     "rate": 0.94921875
+    },
+    {
+     "name": "py_code_wordfreq_high",
+     "rounds": 256,
+     "rate": 0.81640625
+    },
+    {
+     "name": "rewrite_email_off",
+     "rounds": 256,
+     "rate": 0.84765625
+    },
+    {
+     "name": "sum_paragraph_off",
+     "rounds": 256,
+     "rate": 0.7421875
+    },
+    {
+     "name": "write_poem_rain_high",
+     "rounds": 256,
+     "rate": 0.73046875
+    },
+    {
+     "name": "write_story_lighthouse_off",
+     "rounds": 256,
+     "rate": 0.6796875
+    }
+   ],
+   "chat_mean_of_rates": 0.8071986607142857,
+   "chat_pooled": 0.8071986607142857,
+   "draft_ms_mean": 3.3452522526041664,
+   "drafts": 3840,
+   "round_interval_ms_mean": 18.755956309623432,
+   "verify_ms_mean": 14.887668639322918,
+   "note": "ITL_V2n1 / verify time are record-only (MTP off V2 vs sealed T=1, PREREG S2-SH)"
+  },
+  "hot.forced": {
+   "rows": 3378,
+   "accepted": 2800,
+   "pooled_rate": 0.8288928359976317,
+   "cpu_pooled_rate": 0.8285968028419183,
+   "draft_vs_cpu_mtp_rate": 0.9384251036116045,
+   "a0_vs_cpu_main_rate": 0.9431616341030196,
+   "mismatch_rows_median_margin": 0.25,
+   "mismatch_rows": 208,
+   "per_sequence": [
+    {
+     "name": "en_explain_tcp_off",
+     "rows": 256,
+     "npu_rate": 0.81640625,
+     "cpu_rate_same_rows": 0.8125,
+     "cpu_rate_file": 0.8125,
+     "abs_diff_vs_cpu_file": 0.00390625,
+     "draft_vs_cpu_mtp": 0.93359375,
+     "a0_vs_cpu_main": 0.9453125,
+     "g0_npu_equals_stored": true
+    },
+    {
+     "name": "en_explain_vaccine_off",
+     "rows": 256,
+     "npu_rate": 0.7578125,
+     "cpu_rate_same_rows": 0.7421875,
+     "cpu_rate_file": 0.7421875,
+     "abs_diff_vs_cpu_file": 0.015625,
+     "draft_vs_cpu_mtp": 0.94140625,
+     "a0_vs_cpu_main": 0.92578125,
+     "g0_npu_equals_stored": true
+    },
+    {
+     "name": "en_howto_git_high",
+     "rows": 256,
+     "npu_rate": 0.8984375,
+     "cpu_rate_same_rows": 0.90625,
+     "cpu_rate_file": 0.90625,
+     "abs_diff_vs_cpu_file": 0.0078125,
+     "draft_vs_cpu_mtp": 0.94921875,
+     "a0_vs_cpu_main": 0.9609375,
+     "g0_npu_equals_stored": true
+    },
+    {
+     "name": "en_howto_sourdough_off",
+     "rows": 256,
+     "npu_rate": 0.83984375,
+     "cpu_rate_same_rows": 0.83984375,
+     "cpu_rate_file": 0.83984375,
+     "abs_diff_vs_cpu_file": 0.0,
+     "draft_vs_cpu_mtp": 0.93359375,
+     "a0_vs_cpu_main": 0.9609375,
+     "g0_npu_equals_stored": true
+    },
+    {
+     "name": "ko_question_budget_off",
+     "rows": 256,
+     "npu_rate": 0.7421875,
+     "cpu_rate_same_rows": 0.7578125,
+     "cpu_rate_file": 0.7578125,
+     "abs_diff_vs_cpu_file": 0.015625,
+     "draft_vs_cpu_mtp": 0.921875,
+     "a0_vs_cpu_main": 0.9375,
+     "g0_npu_equals_stored": true
+    },
+    {
+     "name": "ko_question_season_off",
+     "rows": 256,
+     "npu_rate": 0.765625,
+     "cpu_rate_same_rows": 0.77734375,
+     "cpu_rate_file": 0.77734375,
+     "abs_diff_vs_cpu_file": 0.01171875,
+     "draft_vs_cpu_mtp": 0.9140625,
+     "a0_vs_cpu_main": 0.90625,
+     "g0_npu_equals_stored": true
+    },
+    {
+     "name": "math_discount_high",
+     "rows": 256,
+     "npu_rate": 0.95703125,
+     "cpu_rate_same_rows": 0.95703125,
+     "cpu_rate_file": 0.95703125,
+     "abs_diff_vs_cpu_file": 0.0,
+     "draft_vs_cpu_mtp": 0.96875,
+     "a0_vs_cpu_main": 0.98046875,
+     "g0_npu_equals_stored": true
+    },
+    {
+     "name": "math_trains_off",
+     "rows": 256,
+     "npu_rate": 0.94140625,
+     "cpu_rate_same_rows": 0.9375,
+     "cpu_rate_file": 0.9375,
+     "abs_diff_vs_cpu_file": 0.00390625,
+     "draft_vs_cpu_mtp": 0.984375,
+     "a0_vs_cpu_main": 0.9921875,
+     "g0_npu_equals_stored": true
+    },
+    {
+     "name": "py_code_dedupe_off",
+     "rows": 256,
+     "npu_rate": 0.96484375,
+     "cpu_rate_same_rows": 0.9609375,
+     "cpu_rate_file": 0.9609375,
+     "abs_diff_vs_cpu_file": 0.00390625,
+     "draft_vs_cpu_mtp": 0.98828125,
+     "a0_vs_cpu_main": 0.99609375,
+     "g0_npu_equals_stored": true
+    },
+    {
+     "name": "py_code_wordfreq_high",
+     "rows": 256,
+     "npu_rate": 0.8515625,
+     "cpu_rate_same_rows": 0.85546875,
+     "cpu_rate_file": 0.85546875,
+     "abs_diff_vs_cpu_file": 0.00390625,
+     "draft_vs_cpu_mtp": 0.94140625,
+     "a0_vs_cpu_main": 0.94921875,
+     "g0_npu_equals_stored": true
+    },
+    {
+     "name": "rewrite_email_off",
+     "rows": 256,
+     "npu_rate": 0.83203125,
+     "cpu_rate_same_rows": 0.82421875,
+     "cpu_rate_file": 0.82421875,
+     "abs_diff_vs_cpu_file": 0.0078125,
+     "draft_vs_cpu_mtp": 0.953125,
+     "a0_vs_cpu_main": 0.9375,
+     "g0_npu_equals_stored": true
+    },
+    {
+     "name": "sum_paragraph_off",
+     "rows": 81,
+     "npu_rate": 0.8765432098765432,
+     "cpu_rate_same_rows": 0.8765432098765432,
+     "cpu_rate_file": 0.8765432098765432,
+     "abs_diff_vs_cpu_file": 0.0,
+     "draft_vs_cpu_mtp": 0.9629629629629629,
+     "a0_vs_cpu_main": 0.9876543209876543,
+     "g0_npu_equals_stored": true
+    },
+    {
+     "name": "write_poem_rain_high",
+     "rows": 256,
+     "npu_rate": 0.73046875,
+     "cpu_rate_same_rows": 0.73828125,
+     "cpu_rate_file": 0.73828125,
+     "abs_diff_vs_cpu_file": 0.0078125,
+     "draft_vs_cpu_mtp": 0.91015625,
+     "a0_vs_cpu_main": 0.90234375,
+     "g0_npu_equals_stored": true
+    },
+    {
+     "name": "write_story_lighthouse_off",
+     "rows": 225,
+     "npu_rate": 0.64,
+     "cpu_rate_same_rows": 0.6222222222222222,
+     "cpu_rate_file": 0.6222222222222222,
+     "abs_diff_vs_cpu_file": 0.01777777777777778,
+     "draft_vs_cpu_mtp": 0.84,
+     "a0_vs_cpu_main": 0.84,
+     "g0_npu_equals_stored": true
+    }
+   ],
+   "max_abs_diff_vs_cpu": 0.01777777777777778,
+   "noise_per_input_abs_diff_max_tolm": 0.031496062992125984,
+   "note": "per-sequence values are record-only (R5 judges the pooled value)"
+  },
+  "hot.free": {
+   "per_sequence": [
+    {
+     "name": "L0s",
+     "rounds": 128,
+     "rate": 0.7734375
+    },
+    {
+     "name": "S0d",
+     "rounds": 128,
+     "rate": 0.78125
+    },
+    {
+     "name": "en_explain_tcp_off",
+     "rounds": 256,
+     "rate": 0.828125
+    },
+    {
+     "name": "en_explain_vaccine_off",
+     "rounds": 256,
+     "rate": 0.765625
+    },
+    {
+     "name": "en_howto_git_high",
+     "rounds": 256,
+     "rate": 0.828125
+    },
+    {
+     "name": "en_howto_sourdough_off",
+     "rounds": 256,
+     "rate": 0.79296875
+    },
+    {
+     "name": "ko_question_budget_off",
+     "rounds": 256,
+     "rate": 0.70703125
+    },
+    {
+     "name": "ko_question_season_off",
+     "rounds": 256,
+     "rate": 0.7265625
+    },
+    {
+     "name": "math_discount_high",
+     "rounds": 256,
+     "rate": 0.953125
+    },
+    {
+     "name": "math_trains_off",
+     "rounds": 256,
+     "rate": 0.93359375
+    },
+    {
+     "name": "py_code_dedupe_off",
+     "rounds": 256,
+     "rate": 0.94921875
+    },
+    {
+     "name": "py_code_wordfreq_high",
+     "rounds": 256,
+     "rate": 0.81640625
+    },
+    {
+     "name": "rewrite_email_off",
+     "rounds": 256,
+     "rate": 0.84765625
+    },
+    {
+     "name": "sum_paragraph_off",
+     "rounds": 256,
+     "rate": 0.7421875
+    },
+    {
+     "name": "write_poem_rain_high",
+     "rounds": 256,
+     "rate": 0.73046875
+    },
+    {
+     "name": "write_story_lighthouse_off",
+     "rounds": 256,
+     "rate": 0.6796875
+    }
+   ],
+   "chat_mean_of_rates": 0.8071986607142857,
+   "chat_pooled": 0.8071986607142857,
+   "draft_ms_mean": 2.905857117447917,
+   "drafts": 3840,
+   "round_interval_ms_mean": 17.596637434100415,
+   "verify_ms_mean": 14.231869130208334,
+   "note": "ITL_V2n1 / verify time are record-only (MTP off V2 vs sealed T=1, PREREG S2-SH)"
+  }
+ },
+ "checks": [
+  {
+   "name": "mode_matches",
+   "measured": [
+    "shadow",
+    "t172_s2_model_v1"
+   ],
+   "threshold": [
+    "shadow",
+    "t172_s2_model_v1"
+   ],
+   "pass": true
+  },
+  {
+   "name": "run_status",
+   "measured": "run_done",
+   "threshold": "run_done | stopped_r5",
+   "pass": true
+  },
+  {
+   "name": "dry_flag_matches",
+   "measured": [
+    false,
+    false
+   ],
+   "threshold": [
+    false,
+    false
+   ],
+   "pass": true
+  },
+  {
+   "name": "driver_rc",
+   "measured": 0,
+   "threshold": "0 (1 allowed after R5 stop)",
+   "pass": true
+  },
+  {
+   "name": "layers",
+   "measured": 40,
+   "threshold": 40,
+   "pass": true
+  },
+  {
+   "name": "plan_is_full",
+   "measured": {
+    "planned": 30,
+    "expected": 30
+   },
+   "threshold": "equal, not partial",
+   "pass": true
+  },
+  {
+   "name": "cold.header_footer",
+   "measured": [
+    1,
+    1,
+    "run_done"
+   ],
+   "threshold": [
+    1,
+    1,
+    "run_done"
+   ],
+   "pass": true
+  },
+  {
+   "name": "cold.items_recorded",
+   "measured": 30,
+   "threshold": 30,
+   "pass": true,
+   "missing": []
+  },
+  {
+   "name": "cold.no_errors",
+   "measured": 0,
+   "threshold": 0,
+   "pass": true,
+   "errors": []
+  },
+  {
+   "name": "cold.one_ok_record_per_id",
+   "measured": 0,
+   "threshold": 0,
+   "pass": true
+  },
+  {
+   "name": "hot.header_footer",
+   "measured": [
+    1,
+    1,
+    "run_done"
+   ],
+   "threshold": [
+    1,
+    1,
+    "run_done"
+   ],
+   "pass": true
+  },
+  {
+   "name": "hot.items_recorded",
+   "measured": 30,
+   "threshold": 30,
+   "pass": true,
+   "missing": []
+  },
+  {
+   "name": "hot.no_errors",
+   "measured": 0,
+   "threshold": 0,
+   "pass": true,
+   "errors": []
+  },
+  {
+   "name": "hot.one_ok_record_per_id",
+   "measured": 0,
+   "threshold": 0,
+   "pass": true
+  },
+  {
+   "name": "compile_fail",
+   "measured": 0,
+   "threshold": 0,
+   "pass": true,
+   "new_failure_entries": [],
+   "exceptions": 0
+  },
+  {
+   "name": "cold.shapes_enumerated_equal_compiled",
+   "measured": {
+    "enumerated": 46,
+    "compiled": 46,
+    "missing": [],
+    "extra": []
+   },
+   "threshold": "equal sets (KN-025)",
+   "pass": true
+  },
+  {
+   "name": "cold.exceptions",
+   "measured": 0,
+   "threshold": 0,
+   "pass": true
+  },
+  {
+   "name": "cold.new_failure_entries",
+   "measured": 0,
+   "threshold": 0,
+   "pass": true
+  },
+  {
+   "name": "cold.rss_hwm_gib",
+   "measured": 2.326,
+   "threshold": "< 24.0",
+   "pass": true
+  },
+  {
+   "name": "hot.shapes_enumerated_equal_compiled",
+   "measured": {
+    "enumerated": 46,
+    "compiled": 46,
+    "missing": [],
+    "extra": []
+   },
+   "threshold": "equal sets (KN-025)",
+   "pass": true
+  },
+  {
+   "name": "hot.exceptions",
+   "measured": 0,
+   "threshold": 0,
+   "pass": true
+  },
+  {
+   "name": "hot.new_failure_entries",
+   "measured": 0,
+   "threshold": 0,
+   "pass": true
+  },
+  {
+   "name": "hot.rss_hwm_gib",
+   "measured": 2.326,
+   "threshold": "< 24.0",
+   "pass": true
+  },
+  {
+   "name": "hot.cache_files_gain",
+   "measured": [
+    820,
+    820
+   ],
+   "threshold": "equal",
+   "pass": true
+  },
+  {
+   "name": "hot.kernels_first_called",
+   "measured": [],
+   "threshold": [],
+   "pass": true
+  },
+  {
+   "name": "hot.kernels_built",
+   "measured": [],
+   "threshold": [],
+   "pass": true
+  },
+  {
+   "name": "hot.new_arg_signatures",
+   "measured": 0,
+   "threshold": 0,
+   "pass": true
+  },
+  {
+   "name": "cold.seeded",
+   "measured": 800,
+   "threshold": "recorded: the first run is not an empty-cache compile",
+   "pass": true
+  },
+  {
+   "name": "script_cache_files",
+   "measured": [
+    800,
+    820
+   ],
+   "threshold": "after == after the last run of the driver",
+   "pass": true
+  },
+  {
+   "name": "cold_hot_digests",
+   "measured": {
+    "ids": 30,
+    "mismatch": 0
+   },
+   "threshold": "ids > 0, mismatch 0",
+   "pass": true,
+   "mismatch_first": []
+  },
+  {
+   "name": "cold.forced_rows_match_cpu_reference",
+   "measured": {
+    "sequences": 14,
+    "bad": 0,
+    "nonfinite_margins": 0
+   },
+   "threshold": "all planned sequences, rows / CPU columns equal the stored files, counters = rows, finite margins",
+   "pass": true,
+   "bad": []
+  },
+  {
+   "name": "cold.forced_pooled_rows",
+   "measured": 3378,
+   "threshold": 3378,
+   "pass": true
+  },
+  {
+   "name": "R5.forced_pooled_rate",
+   "measured": 0.8288928359976317,
+   "threshold": ">= 0.779 (0.829 - 0.05, PREREG R5; stop and investigate when below)",
+   "pass": true,
+   "dry_note": null
+  },
+  {
+   "name": "cold.nonfinite",
+   "measured": [
+    0,
+    0,
+    0
+   ],
+   "threshold": [
+    0,
+    0,
+    0
+   ],
+   "pass": true
+  },
+  {
+   "name": "cold.free_records_consistent",
+   "measured": {
+    "sequences": 16,
+    "bad": 0
+   },
+   "threshold": "all planned, rows / match / shadow counters recomputed",
+   "pass": true,
+   "bad": []
+  },
+  {
+   "name": "cold.rounds_and_mtp_counters",
+   "measured": {
+    "rounds_n1": 7218,
+    "rounds_n2": 0,
+    "commits": {
+     "accepted": 0,
+     "rejected": 7218
+    },
+    "draft_calls": 7218,
+    "hole_fills": 0
+   },
+   "threshold": {
+    "rounds_n1": 7218,
+    "rounds_n2": 0,
+    "commits": {
+     "accepted": 0,
+     "rejected": 7218
+    },
+    "draft_calls": 7218,
+    "hole_fills": 0
+   },
+   "pass": true
+  },
+  {
+   "name": "hot.forced_rows_match_cpu_reference",
+   "measured": {
+    "sequences": 14,
+    "bad": 0,
+    "nonfinite_margins": 0
+   },
+   "threshold": "all planned sequences, rows / CPU columns equal the stored files, counters = rows, finite margins",
+   "pass": true,
+   "bad": []
+  },
+  {
+   "name": "hot.forced_pooled_rows",
+   "measured": 3378,
+   "threshold": 3378,
+   "pass": true
+  },
+  {
+   "name": "hot.nonfinite",
+   "measured": [
+    0,
+    0,
+    0
+   ],
+   "threshold": [
+    0,
+    0,
+    0
+   ],
+   "pass": true
+  },
+  {
+   "name": "hot.free_records_consistent",
+   "measured": {
+    "sequences": 16,
+    "bad": 0
+   },
+   "threshold": "all planned, rows / match / shadow counters recomputed",
+   "pass": true,
+   "bad": []
+  },
+  {
+   "name": "hot.rounds_and_mtp_counters",
+   "measured": {
+    "rounds_n1": 7218,
+    "rounds_n2": 0,
+    "commits": {
+     "accepted": 0,
+     "rejected": 7218
+    },
+    "draft_calls": 7218,
+    "hole_fills": 0
+   },
+   "threshold": {
+    "rounds_n1": 7218,
+    "rounds_n2": 0,
+    "commits": {
+     "accepted": 0,
+     "rejected": 7218
+    },
+    "draft_calls": 7218,
+    "hole_fills": 0
+   },
+   "pass": true
+  },
+  {
+   "name": "draft_wall_time_ms",
+   "measured": 2.905857117447917,
+   "threshold": "<= 5.0 ms (INCONCLUSIVE above, PREREG S2-SH iv)",
+   "pass": true,
+   "dry_note": null
+  }
+ ],
+ "job_rc": {
+  "runner": 0
+ },
+ "flush_counter": {
+  "counted": false,
+  "note": "no flush counter in the sealed engine: no recompile at hot = hot cache files +0, no first call / build / new operand signature, cold == hot digests"
+ },
+ "cpu_fallback": {
+  "counted": false,
+  "note": "FURIOSA_TORCH_LOG=trace separate process (cpu-fallback skill); not part of this job"
+ },
+ "references": {
+  "shadow": "stored CPU chat sequences + mtp_accept_tf_chat_r1.json (CPU accept[m] = mtp_top1[m] == main_top1[m + 1])",
+  "g3": "OFF = V2 n=1 in the same V2 program (R-M1, R-M3 body); MTP state = independent sequential re-run (R-M3 MTP)",
+  "short4": "enumerate_shapes_v2(mtp='live', real rows) == Kern.ok > 0"
+ },
+ "incomplete": [],
+ "failed_checks": []
+}

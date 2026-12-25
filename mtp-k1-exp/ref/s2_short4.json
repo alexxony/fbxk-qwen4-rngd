@@ -1,0 +1,283 @@
+{
+ "format": "t172_s2_model_verdict_v1",
+ "gate": "s2_short4",
+ "task": "TASK-172",
+ "mode": "short4",
+ "tag": "main",
+ "dry_cpu": false,
+ "status": "PASS",
+ "complete": true,
+ "utc": "2026-12-23T17:53:56Z",
+ "run_dir": "/root/ksh/handoff/serving/task172/out/s2_model_runs/short4_main",
+ "reason": null,
+ "numbers": {
+  "run.rss_hwm_gib": 12.028,
+  "run.seconds": 2287.89,
+  "cache": {
+   "files_start": 0,
+   "after_run": 480,
+   "seeded": 0
+  },
+  "short4": {
+   "per_prompt": [
+    {
+     "name": "A0",
+     "len": 1024,
+     "rounds": 4,
+     "natural_accepts": 3,
+     "forced_rejects": 1,
+     "prefill_s": 899.177,
+     "rss_after_rounds_gib": 6.924
+    },
+    {
+     "name": "B0",
+     "len": 4096,
+     "rounds": 4,
+     "natural_accepts": 1,
+     "forced_rejects": 1,
+     "prefill_s": 1184.367,
+     "rss_after_rounds_gib": 12.028
+    }
+   ],
+   "rss_hwm_gib": 12.028,
+   "shapes": {
+    "enumerated": 48,
+    "compiled": 48,
+    "missing": [],
+    "extra": []
+   }
+  }
+ },
+ "checks": [
+  {
+   "name": "mode_matches",
+   "measured": [
+    "short4",
+    "t172_s2_model_v1"
+   ],
+   "threshold": [
+    "short4",
+    "t172_s2_model_v1"
+   ],
+   "pass": true
+  },
+  {
+   "name": "run_status",
+   "measured": "run_done",
+   "threshold": "run_done",
+   "pass": true
+  },
+  {
+   "name": "dry_flag_matches",
+   "measured": [
+    false,
+    false
+   ],
+   "threshold": [
+    false,
+    false
+   ],
+   "pass": true
+  },
+  {
+   "name": "driver_rc",
+   "measured": 0,
+   "threshold": 0,
+   "pass": true
+  },
+  {
+   "name": "layers",
+   "measured": 40,
+   "threshold": 40,
+   "pass": true
+  },
+  {
+   "name": "plan_is_full",
+   "measured": {
+    "planned": 2,
+    "expected": 2
+   },
+   "threshold": "equal, not partial",
+   "pass": true
+  },
+  {
+   "name": "run.header_footer",
+   "measured": [
+    1,
+    1,
+    "run_done"
+   ],
+   "threshold": [
+    1,
+    1,
+    "run_done"
+   ],
+   "pass": true
+  },
+  {
+   "name": "run.items_recorded",
+   "measured": 2,
+   "threshold": 2,
+   "pass": true,
+   "missing": []
+  },
+  {
+   "name": "run.no_errors",
+   "measured": 0,
+   "threshold": 0,
+   "pass": true,
+   "errors": []
+  },
+  {
+   "name": "run.one_ok_record_per_id",
+   "measured": 0,
+   "threshold": 0,
+   "pass": true
+  },
+  {
+   "name": "compile_fail",
+   "measured": 0,
+   "threshold": 0,
+   "pass": true,
+   "new_failure_entries": [],
+   "exceptions": 0
+  },
+  {
+   "name": "run.shapes_enumerated_equal_compiled",
+   "measured": {
+    "enumerated": 48,
+    "compiled": 48,
+    "missing": [],
+    "extra": []
+   },
+   "threshold": "equal sets (KN-025)",
+   "pass": true
+  },
+  {
+   "name": "run.exceptions",
+   "measured": 0,
+   "threshold": 0,
+   "pass": true
+  },
+  {
+   "name": "run.new_failure_entries",
+   "measured": 0,
+   "threshold": 0,
+   "pass": true
+  },
+  {
+   "name": "run.rss_hwm_gib",
+   "measured": 12.028,
+   "threshold": "< 24.0",
+   "pass": true
+  },
+  {
+   "name": "cold.started_empty_and_compiled",
+   "measured": [
+    0,
+    480
+   ],
+   "threshold": "start 0, after the first run > 0",
+   "pass": true
+  },
+  {
+   "name": "script_cache_files",
+   "measured": [
+    0,
+    480
+   ],
+   "threshold": "after == after the last run of the driver",
+   "pass": true
+  },
+  {
+   "name": "short4.prompts_complete",
+   "measured": [
+    "A0",
+    "B0"
+   ],
+   "threshold": [
+    "A0",
+    "B0"
+   ],
+   "pass": true
+  },
+  {
+   "name": "short4.rounds_natural_accept_forced_reject_counters",
+   "measured": {
+    "prompts": 2,
+    "bad": 0
+   },
+   "threshold": ">= 4 rounds (N N N R, extended until a natural accept / an effective forced reject), MTP counters = the independent plan, rope_off 1, per-round structure, launches 6 / 8 / 2",
+   "pass": true,
+   "bad": []
+  },
+  {
+   "name": "short4.commits_counter",
+   "measured": {
+    "accepted": 4,
+    "rejected": 4
+   },
+   "threshold": {
+    "accepted": 4,
+    "rejected": 4
+   },
+   "pass": true
+  },
+  {
+   "name": "short4.pair_calls_counter",
+   "measured": {
+    "n1": 0,
+    "n2": 320
+   },
+   "threshold": {
+    "n1": 0,
+    "n2": 320
+   },
+   "pass": true
+  },
+  {
+   "name": "short4.nonfinite_rows",
+   "measured": [
+    0,
+    0,
+    0
+   ],
+   "threshold": [
+    0,
+    0,
+    0
+   ],
+   "pass": true
+  },
+  {
+   "name": "short4.mtp_counters_closed",
+   "measured": {
+    "mtp_draft_calls": 10,
+    "hole_fills": 4
+   },
+   "threshold": {
+    "mtp_draft_calls": 10,
+    "hole_fills": 4
+   },
+   "pass": true
+  }
+ ],
+ "job_rc": {
+  "runner": 0
+ },
+ "flush_counter": {
+  "counted": false,
+  "note": "no flush counter in the sealed engine: no recompile at hot = hot cache files +0, no first call / build / new operand signature, cold == hot digests"
+ },
+ "cpu_fallback": {
+  "counted": false,
+  "note": "FURIOSA_TORCH_LOG=trace separate process (cpu-fallback skill); not part of this job"
+ },
+ "references": {
+  "shadow": "stored CPU chat sequences + mtp_accept_tf_chat_r1.json (CPU accept[m] = mtp_top1[m] == main_top1[m + 1])",
+  "g3": "OFF = V2 n=1 in the same V2 program (R-M1, R-M3 body); MTP state = independent sequential re-run (R-M3 MTP)",
+  "short4": "enumerate_shapes_v2(mtp='live', real rows) == Kern.ok > 0"
+ },
+ "incomplete": [],
+ "failed_checks": []
+}

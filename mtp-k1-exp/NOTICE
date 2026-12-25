@@ -1,0 +1,13 @@
+Qwen4 MTP K=1 reproduction package mtp-k1-exp-0.1 (source part): Qwen/Qwen4-35B-A3B-FP8 on 2 FuriosaAI RNGD chips, measurement harness for MTP K=1 speculative decoding.
+EXPERIMENTAL, UNCERTIFIED. Not a server.
+
+Copyright 2026 Kim Sanghyun
+Contributors: Im kyungbin, Lee dong Uk, Lee MinSoo, Song HaGyoung, Cho ChunSan, Oh SangMin
+The engine code (code/), the measurement harness (harness/) and reproduce.sh in this directory are licensed under the Apache License, Version 2.0 (LICENSE).
+The five SDK-derived kernel files code/kernels/{bf16_variants,attention,sdk_units,hc,u5v}.py are original or derivative code of the FuriosaAI SDK, are NOT covered
+by that Apache License, and are not in this repository (they are only in the Hugging Face package, on the FuriosaAI SDK's license terms).
+
+Model: Qwen/Qwen4-35B-A3B-FP8 (Apache-2.0), revision 4d35041fcd017a5608bd83bb65388757919d029c, https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8. The re-laid-out weights,
+compiled caches and the model's license file (LICENSE.Qwen4) are in the Hugging Face package, not here.
+
+The FuriosaAI SDK (furiosa-torch 2026.6.0b0, furiosa-kernels 2026.6.0b0, furiosa-tcl 2026.6.0b0) is under a proprietary FuriosaAI license; it is not included and must be installed separately.

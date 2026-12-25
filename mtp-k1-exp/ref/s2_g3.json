@@ -1,0 +1,994 @@
+{
+ "format": "t172_s2_model_verdict_v1",
+ "gate": "s2_g3",
+ "task": "TASK-172",
+ "mode": "g3",
+ "tag": "main",
+ "dry_cpu": false,
+ "status": "PASS",
+ "complete": true,
+ "utc": "2026-12-23T17:15:05Z",
+ "run_dir": "/root/ksh/handoff/serving/task172/out/s2_model_runs/g3_main",
+ "reason": null,
+ "numbers": {
+  "cold.rss_hwm_gib": 2.325,
+  "cold.seconds": 132.39,
+  "hot.rss_hwm_gib": 2.325,
+  "hot.seconds": 99.63,
+  "cache": {
+   "files_start": 800,
+   "after_cold": 820,
+   "after_hot": 820,
+   "seeded": 800
+  },
+  "cold.natural": {
+   "natural_rounds": 328,
+   "natural_committed_accepts": 261,
+   "note": "record only: live acceptance of S0 / L0 prompts is not the R-M5 population (chat-14 is, S2-SH / S2-E)"
+  },
+  "cold.counts": {
+   "rounds_n1": 470,
+   "rounds_n2": 351,
+   "accepted": 277,
+   "cases": 24,
+   "refs": 3,
+   "layers": 40,
+   "mtp_counters": {
+    "mtp_fill_rows": 55984,
+    "u17_t128_calls": 438,
+    "launches": {
+     "fill": 582,
+     "draft": 8022,
+     "hole": 550
+    },
+    "paths": {
+     "merged": 1418,
+     "unmerged": 0
+    },
+    "draft_dense": 561,
+    "draft_sparse": 582
+   }
+  },
+  "hot.natural": {
+   "natural_rounds": 328,
+   "natural_committed_accepts": 261,
+   "note": "record only: live acceptance of S0 / L0 prompts is not the R-M5 population (chat-14 is, S2-SH / S2-E)"
+  },
+  "hot.counts": {
+   "rounds_n1": 470,
+   "rounds_n2": 351,
+   "accepted": 277,
+   "cases": 24,
+   "refs": 3,
+   "layers": 40,
+   "mtp_counters": {
+    "mtp_fill_rows": 55984,
+    "u17_t128_calls": 438,
+    "launches": {
+     "fill": 582,
+     "draft": 8022,
+     "hole": 550
+    },
+    "paths": {
+     "merged": 1418,
+     "unmerged": 0
+    },
+    "draft_dense": 561,
+    "draft_sparse": 582
+   }
+  }
+ },
+ "checks": [
+  {
+   "name": "mode_matches",
+   "measured": [
+    "g3",
+    "t172_s2_model_v1"
+   ],
+   "threshold": [
+    "g3",
+    "t172_s2_model_v1"
+   ],
+   "pass": true
+  },
+  {
+   "name": "run_status",
+   "measured": "run_done",
+   "threshold": "run_done",
+   "pass": true
+  },
+  {
+   "name": "dry_flag_matches",
+   "measured": [
+    false,
+    false
+   ],
+   "threshold": [
+    false,
+    false
+   ],
+   "pass": true
+  },
+  {
+   "name": "driver_rc",
+   "measured": 0,
+   "threshold": 0,
+   "pass": true
+  },
+  {
+   "name": "layers",
+   "measured": 40,
+   "threshold": 40,
+   "pass": true
+  },
+  {
+   "name": "plan_is_full",
+   "measured": {
+    "planned": 24,
+    "expected": 24
+   },
+   "threshold": "equal, not partial",
+   "pass": true
+  },
+  {
+   "name": "cold.header_footer",
+   "measured": [
+    1,
+    1,
+    "run_done"
+   ],
+   "threshold": [
+    1,
+    1,
+    "run_done"
+   ],
+   "pass": true
+  },
+  {
+   "name": "cold.items_recorded",
+   "measured": 24,
+   "threshold": 24,
+   "pass": true,
+   "missing": []
+  },
+  {
+   "name": "cold.no_errors",
+   "measured": 0,
+   "threshold": 0,
+   "pass": true,
+   "errors": []
+  },
+  {
+   "name": "cold.one_ok_record_per_id",
+   "measured": 0,
+   "threshold": 0,
+   "pass": true
+  },
+  {
+   "name": "hot.header_footer",
+   "measured": [
+    1,
+    1,
+    "run_done"
+   ],
+   "threshold": [
+    1,
+    1,
+    "run_done"
+   ],
+   "pass": true
+  },
+  {
+   "name": "hot.items_recorded",
+   "measured": 24,
+   "threshold": 24,
+   "pass": true,
+   "missing": []
+  },
+  {
+   "name": "hot.no_errors",
+   "measured": 0,
+   "threshold": 0,
+   "pass": true,
+   "errors": []
+  },
+  {
+   "name": "hot.one_ok_record_per_id",
+   "measured": 0,
+   "threshold": 0,
+   "pass": true
+  },
+  {
+   "name": "compile_fail",
+   "measured": 0,
+   "threshold": 0,
+   "pass": true,
+   "new_failure_entries": [],
+   "exceptions": 0
+  },
+  {
+   "name": "cold.shapes_enumerated_equal_compiled",
+   "measured": {
+    "enumerated": 46,
+    "compiled": 46,
+    "missing": [],
+    "extra": []
+   },
+   "threshold": "equal sets (KN-025)",
+   "pass": true
+  },
+  {
+   "name": "cold.exceptions",
+   "measured": 0,
+   "threshold": 0,
+   "pass": true
+  },
+  {
+   "name": "cold.new_failure_entries",
+   "measured": 0,
+   "threshold": 0,
+   "pass": true
+  },
+  {
+   "name": "cold.rss_hwm_gib",
+   "measured": 2.325,
+   "threshold": "< 24.0",
+   "pass": true
+  },
+  {
+   "name": "hot.shapes_enumerated_equal_compiled",
+   "measured": {
+    "enumerated": 46,
+    "compiled": 46,
+    "missing": [],
+    "extra": []
+   },
+   "threshold": "equal sets (KN-025)",
+   "pass": true
+  },
+  {
+   "name": "hot.exceptions",
+   "measured": 0,
+   "threshold": 0,
+   "pass": true
+  },
+  {
+   "name": "hot.new_failure_entries",
+   "measured": 0,
+   "threshold": 0,
+   "pass": true
+  },
+  {
+   "name": "hot.rss_hwm_gib",
+   "measured": 2.325,
+   "threshold": "< 24.0",
+   "pass": true
+  },
+  {
+   "name": "hot.cache_files_gain",
+   "measured": [
+    820,
+    820
+   ],
+   "threshold": "equal",
+   "pass": true
+  },
+  {
+   "name": "hot.kernels_first_called",
+   "measured": [],
+   "threshold": [],
+   "pass": true
+  },
+  {
+   "name": "hot.kernels_built",
+   "measured": [],
+   "threshold": [],
+   "pass": true
+  },
+  {
+   "name": "hot.new_arg_signatures",
+   "measured": 0,
+   "threshold": 0,
+   "pass": true
+  },
+  {
+   "name": "cold.seeded",
+   "measured": 800,
+   "threshold": "recorded: the first run is not an empty-cache compile",
+   "pass": true
+  },
+  {
+   "name": "script_cache_files",
+   "measured": [
+    800,
+    820
+   ],
+   "threshold": "after == after the last run of the driver",
+   "pass": true
+  },
+  {
+   "name": "cold_hot_digests",
+   "measured": {
+    "ids": 27,
+    "mismatch": 0
+   },
+   "threshold": "ids > 0, mismatch 0",
+   "pass": true,
+   "mismatch_first": []
+  },
+  {
+   "name": "cold.refs_recorded",
+   "measured": 0,
+   "threshold": 0,
+   "pass": true,
+   "missing": []
+  },
+  {
+   "name": "hot.refs_recorded",
+   "measured": 0,
+   "threshold": 0,
+   "pass": true,
+   "missing": []
+  },
+  {
+   "name": "cold.R-M1a_tokens",
+   "measured": {
+    "rows": 689,
+    "cases_with_mismatch": 0
+   },
+   "threshold": "rows > 0, mismatch 0 (ON committed token == OFF token of the same position)",
+   "pass": true,
+   "cases": []
+  },
+  {
+   "name": "cold.R-M1b_bytes_row0",
+   "measured": {
+    "rows": 414,
+    "cases_with_mismatch": 0
+   },
+   "threshold": "rows > 0, f32 logits bytes == OFF",
+   "pass": true,
+   "cases": []
+  },
+  {
+   "name": "cold.R-M1b_bytes_row1",
+   "measured": {
+    "rows": 275,
+    "cases_with_mismatch": 0
+   },
+   "threshold": "rows > 0, f32 logits bytes == OFF (row number recorded)",
+   "pass": true,
+   "cases": []
+  },
+  {
+   "name": "cold.stream_equals_off",
+   "measured": 0,
+   "threshold": 0,
+   "pass": true,
+   "bad": []
+  },
+  {
+   "name": "cold.prefill_first_token_equals_off",
+   "measured": 0,
+   "threshold": 0,
+   "pass": true,
+   "cases": []
+  },
+  {
+   "name": "cold.op_effects",
+   "measured": 0,
+   "threshold": 0,
+   "pass": true,
+   "cases": []
+  },
+  {
+   "name": "cold.mtp_round_structure",
+   "measured": 0,
+   "threshold": "0: draft row = p_next - 1, hc row = tokens - 1, token = last committed, hole row = p0 only after a committed accept, per-round counters",
+   "pass": true,
+   "bad": []
+  },
+  {
+   "name": "cold.mtp_case_counters_and_rows",
+   "measured": 0,
+   "threshold": "0: prompt fill = plan, drafts = 1 + non-skipped rounds, holes, rows from the Call log",
+   "pass": true,
+   "bad": []
+  },
+  {
+   "name": "cold.launch_counts",
+   "measured": 0,
+   "threshold": "0: draft 6 dense / 8 sparse launches, hole fill 2",
+   "pass": true,
+   "bad": []
+  },
+  {
+   "name": "cold.rope_off_every_call_1",
+   "measured": 0,
+   "threshold": 0,
+   "pass": true,
+   "bad": []
+  },
+  {
+   "name": "cold.R-M3_mtp_state_vs_rerun",
+   "measured": {
+    "cases": 24,
+    "checkpoints": 66,
+    "bad": 0
+   },
+   "threshold": "checkpoints > 0, KV slots 1..p_next / tail prefix / complete ck rows byte equal to the sequential re-run (no fallback: same program, same inputs)",
+   "pass": true,
+   "bad": []
+  },
+  {
+   "name": "cold.mtp_draft_tokens_equal_rerun",
+   "measured": 0,
+   "threshold": 0,
+   "pass": true,
+   "bad": []
+  },
+  {
+   "name": "cold.eos_cases",
+   "measured": {
+    "cases": 4,
+    "bad": 0
+   },
+   "threshold": "a0 = EOS (accepted n=2 and n=1, dense and sparse): stream ends at EOS = OFF, a1 dropped, no hole / draft / fill / launch after, eos_stops 1",
+   "pass": true,
+   "bad": []
+  },
+  {
+   "name": "cold.after_reject_tokens_ge8_groups_ge2",
+   "measured": 0,
+   "threshold": 0,
+   "pass": true,
+   "bad": []
+  },
+  {
+   "name": "cold.R-M3_body_state_after_reject",
+   "measured": {
+    "strict_cases": 8,
+    "keys": 736,
+    "layers": 40,
+    "fallback_items": 0,
+    "bad": 0
+   },
+   "threshold": "cases > 0, keys > 0, every loaded layer, bytes equal to OFF (DEV1 fallback only attention tail_prefix / ck_complete)",
+   "pass": true,
+   "bad": []
+  },
+  {
+   "name": "cold.coverage_reject_r0.S0d",
+   "measured": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "threshold": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "pass": true
+  },
+  {
+   "name": "cold.coverage_hole_fill_r0.S0d",
+   "measured": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "threshold": "dense: every r0 of [0, 1, 2, 3] (all 0..3 in the full plan) at least once",
+   "pass": true,
+   "all_pairs": [
+    [
+     0,
+     "dense"
+    ],
+    [
+     1,
+     "dense"
+    ],
+    [
+     2,
+     "dense"
+    ],
+    [
+     3,
+     "dense"
+    ]
+   ]
+  },
+  {
+   "name": "cold.coverage_reject_r0.L0s",
+   "measured": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "threshold": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "pass": true
+  },
+  {
+   "name": "cold.coverage_hole_fill_r0.L0s",
+   "measured": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "threshold": "sparse: every r0 of [0, 1, 2, 3] (all 0..3 in the full plan) at least once",
+   "pass": true,
+   "all_pairs": [
+    [
+     0,
+     "dense"
+    ],
+    [
+     0,
+     "sparse"
+    ],
+    [
+     1,
+     "sparse"
+    ],
+    [
+     2,
+     "sparse"
+    ],
+    [
+     3,
+     "sparse"
+    ]
+   ]
+  },
+  {
+   "name": "cold.coverage_natural_rounds",
+   "measured": {
+    "S0d.nat": 64,
+    "L0s.nat": 64,
+    "L0b.nat": 64
+   },
+   "threshold": ">= 64 natural live rounds per request",
+   "pass": true
+  },
+  {
+   "name": "cold.coverage_boundary",
+   "measured": [
+    [
+     "dense",
+     2,
+     2048
+    ],
+    [
+     "dense",
+     1,
+     2050
+    ],
+    [
+     "sparse",
+     2,
+     2051
+    ]
+   ],
+   "threshold": "dense n=2 at 2048, dense n=1 at 2050, sparse n=2 accepted",
+   "pass": true
+  },
+  {
+   "name": "cold.nonfinite_rows",
+   "measured": 0,
+   "threshold": 0,
+   "pass": true
+  },
+  {
+   "name": "cold.nonfinite_pad_rows",
+   "measured": 0,
+   "threshold": 0,
+   "pass": true
+  },
+  {
+   "name": "cold.commits_counter",
+   "measured": {
+    "accepted": 277,
+    "rejected": 544
+   },
+   "threshold": {
+    "accepted": 277,
+    "rejected": 544
+   },
+   "pass": true
+  },
+  {
+   "name": "cold.pair_calls_counter",
+   "measured": {
+    "n1": 18800,
+    "n2": 14040
+   },
+   "threshold": {
+    "n1": 18800,
+    "n2": 14040
+   },
+   "pass": true
+  },
+  {
+   "name": "cold.rounds_counter",
+   "measured": {
+    "rounds_n1": 470,
+    "rounds_n2": 351,
+    "forced_accepts": 0
+   },
+   "threshold": {
+    "rounds_n1": 470,
+    "rounds_n2": 351,
+    "forced_accepts": 0
+   },
+   "pass": true
+  },
+  {
+   "name": "cold.mtp_counters_closed",
+   "measured": {
+    "mtp_draft_calls": 1143,
+    "mtp_fill_calls": 48,
+    "hole_fills": 275,
+    "mtp_eos_stops": 4,
+    "nonfinite_draft_rows": 0
+   },
+   "threshold": {
+    "mtp_draft_calls": 1143,
+    "mtp_fill_calls": 48,
+    "hole_fills": 275,
+    "mtp_eos_stops": 4,
+    "nonfinite_draft_rows": 0
+   },
+   "pass": true
+  },
+  {
+   "name": "hot.R-M1a_tokens",
+   "measured": {
+    "rows": 689,
+    "cases_with_mismatch": 0
+   },
+   "threshold": "rows > 0, mismatch 0 (ON committed token == OFF token of the same position)",
+   "pass": true,
+   "cases": []
+  },
+  {
+   "name": "hot.R-M1b_bytes_row0",
+   "measured": {
+    "rows": 414,
+    "cases_with_mismatch": 0
+   },
+   "threshold": "rows > 0, f32 logits bytes == OFF",
+   "pass": true,
+   "cases": []
+  },
+  {
+   "name": "hot.R-M1b_bytes_row1",
+   "measured": {
+    "rows": 275,
+    "cases_with_mismatch": 0
+   },
+   "threshold": "rows > 0, f32 logits bytes == OFF (row number recorded)",
+   "pass": true,
+   "cases": []
+  },
+  {
+   "name": "hot.stream_equals_off",
+   "measured": 0,
+   "threshold": 0,
+   "pass": true,
+   "bad": []
+  },
+  {
+   "name": "hot.prefill_first_token_equals_off",
+   "measured": 0,
+   "threshold": 0,
+   "pass": true,
+   "cases": []
+  },
+  {
+   "name": "hot.op_effects",
+   "measured": 0,
+   "threshold": 0,
+   "pass": true,
+   "cases": []
+  },
+  {
+   "name": "hot.mtp_round_structure",
+   "measured": 0,
+   "threshold": "0: draft row = p_next - 1, hc row = tokens - 1, token = last committed, hole row = p0 only after a committed accept, per-round counters",
+   "pass": true,
+   "bad": []
+  },
+  {
+   "name": "hot.mtp_case_counters_and_rows",
+   "measured": 0,
+   "threshold": "0: prompt fill = plan, drafts = 1 + non-skipped rounds, holes, rows from the Call log",
+   "pass": true,
+   "bad": []
+  },
+  {
+   "name": "hot.launch_counts",
+   "measured": 0,
+   "threshold": "0: draft 6 dense / 8 sparse launches, hole fill 2",
+   "pass": true,
+   "bad": []
+  },
+  {
+   "name": "hot.rope_off_every_call_1",
+   "measured": 0,
+   "threshold": 0,
+   "pass": true,
+   "bad": []
+  },
+  {
+   "name": "hot.R-M3_mtp_state_vs_rerun",
+   "measured": {
+    "cases": 24,
+    "checkpoints": 66,
+    "bad": 0
+   },
+   "threshold": "checkpoints > 0, KV slots 1..p_next / tail prefix / complete ck rows byte equal to the sequential re-run (no fallback: same program, same inputs)",
+   "pass": true,
+   "bad": []
+  },
+  {
+   "name": "hot.mtp_draft_tokens_equal_rerun",
+   "measured": 0,
+   "threshold": 0,
+   "pass": true,
+   "bad": []
+  },
+  {
+   "name": "hot.eos_cases",
+   "measured": {
+    "cases": 4,
+    "bad": 0
+   },
+   "threshold": "a0 = EOS (accepted n=2 and n=1, dense and sparse): stream ends at EOS = OFF, a1 dropped, no hole / draft / fill / launch after, eos_stops 1",
+   "pass": true,
+   "bad": []
+  },
+  {
+   "name": "hot.after_reject_tokens_ge8_groups_ge2",
+   "measured": 0,
+   "threshold": 0,
+   "pass": true,
+   "bad": []
+  },
+  {
+   "name": "hot.R-M3_body_state_after_reject",
+   "measured": {
+    "strict_cases": 8,
+    "keys": 736,
+    "layers": 40,
+    "fallback_items": 0,
+    "bad": 0
+   },
+   "threshold": "cases > 0, keys > 0, every loaded layer, bytes equal to OFF (DEV1 fallback only attention tail_prefix / ck_complete)",
+   "pass": true,
+   "bad": []
+  },
+  {
+   "name": "hot.coverage_reject_r0.S0d",
+   "measured": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "threshold": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "pass": true
+  },
+  {
+   "name": "hot.coverage_hole_fill_r0.S0d",
+   "measured": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "threshold": "dense: every r0 of [0, 1, 2, 3] (all 0..3 in the full plan) at least once",
+   "pass": true,
+   "all_pairs": [
+    [
+     0,
+     "dense"
+    ],
+    [
+     1,
+     "dense"
+    ],
+    [
+     2,
+     "dense"
+    ],
+    [
+     3,
+     "dense"
+    ]
+   ]
+  },
+  {
+   "name": "hot.coverage_reject_r0.L0s",
+   "measured": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "threshold": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "pass": true
+  },
+  {
+   "name": "hot.coverage_hole_fill_r0.L0s",
+   "measured": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "threshold": "sparse: every r0 of [0, 1, 2, 3] (all 0..3 in the full plan) at least once",
+   "pass": true,
+   "all_pairs": [
+    [
+     0,
+     "dense"
+    ],
+    [
+     0,
+     "sparse"
+    ],
+    [
+     1,
+     "sparse"
+    ],
+    [
+     2,
+     "sparse"
+    ],
+    [
+     3,
+     "sparse"
+    ]
+   ]
+  },
+  {
+   "name": "hot.coverage_natural_rounds",
+   "measured": {
+    "S0d.nat": 64,
+    "L0s.nat": 64,
+    "L0b.nat": 64
+   },
+   "threshold": ">= 64 natural live rounds per request",
+   "pass": true
+  },
+  {
+   "name": "hot.coverage_boundary",
+   "measured": [
+    [
+     "dense",
+     2,
+     2048
+    ],
+    [
+     "dense",
+     1,
+     2050
+    ],
+    [
+     "sparse",
+     2,
+     2051
+    ]
+   ],
+   "threshold": "dense n=2 at 2048, dense n=1 at 2050, sparse n=2 accepted",
+   "pass": true
+  },
+  {
+   "name": "hot.nonfinite_rows",
+   "measured": 0,
+   "threshold": 0,
+   "pass": true
+  },
+  {
+   "name": "hot.nonfinite_pad_rows",
+   "measured": 0,
+   "threshold": 0,
+   "pass": true
+  },
+  {
+   "name": "hot.commits_counter",
+   "measured": {
+    "accepted": 277,
+    "rejected": 544
+   },
+   "threshold": {
+    "accepted": 277,
+    "rejected": 544
+   },
+   "pass": true
+  },
+  {
+   "name": "hot.pair_calls_counter",
+   "measured": {
+    "n1": 18800,
+    "n2": 14040
+   },
+   "threshold": {
+    "n1": 18800,
+    "n2": 14040
+   },
+   "pass": true
+  },
+  {
+   "name": "hot.rounds_counter",
+   "measured": {
+    "rounds_n1": 470,
+    "rounds_n2": 351,
+    "forced_accepts": 0
+   },
+   "threshold": {
+    "rounds_n1": 470,
+    "rounds_n2": 351,
+    "forced_accepts": 0
+   },
+   "pass": true
+  },
+  {
+   "name": "hot.mtp_counters_closed",
+   "measured": {
+    "mtp_draft_calls": 1143,
+    "mtp_fill_calls": 48,
+    "hole_fills": 275,
+    "mtp_eos_stops": 4,
+    "nonfinite_draft_rows": 0
+   },
+   "threshold": {
+    "mtp_draft_calls": 1143,
+    "mtp_fill_calls": 48,
+    "hole_fills": 275,
+    "mtp_eos_stops": 4,
+    "nonfinite_draft_rows": 0
+   },
+   "pass": true
+  }
+ ],
+ "job_rc": {
+  "runner": 0
+ },
+ "flush_counter": {
+  "counted": false,
+  "note": "no flush counter in the sealed engine: no recompile at hot = hot cache files +0, no first call / build / new operand signature, cold == hot digests"
+ },
+ "cpu_fallback": {
+  "counted": false,
+  "note": "FURIOSA_TORCH_LOG=trace separate process (cpu-fallback skill); not part of this job"
+ },
+ "references": {
+  "shadow": "stored CPU chat sequences + mtp_accept_tf_chat_r1.json (CPU accept[m] = mtp_top1[m] == main_top1[m + 1])",
+  "g3": "OFF = V2 n=1 in the same V2 program (R-M1, R-M3 body); MTP state = independent sequential re-run (R-M3 MTP)",
+  "short4": "enumerate_shapes_v2(mtp='live', real rows) == Kern.ok > 0"
+ },
+ "incomplete": [],
+ "failed_checks": []
+}

@@ -66,3 +66,5 @@ describes.
   (Apache-2.0).
 - Package format: FXB_EX as defined by [fxbX](https://github.com/smallstep-zzz/fxbX) (Apache-2.0); `fbxk/package.py`
   re-implements its archive rules, no fxbX code is included.
+
+- [mtp-k1-exp/](mtp-k1-exp/): Qwen4 MTP K=1 reproduction code (experimental, uncertified); full package on [Hugging Face](https://huggingface.co/puggykk/Qwen4-35B-A3B-FP8-RNGD-2chip-mtp-k1-experimental)
